@@ -66,15 +66,6 @@ const johann = {
 
 ---
 
-### 🎯 Currently
-
-- **Building** internal developer platform serving 200+ engineers
-- **Writing** about TypeScript patterns, build systems, DX on [blog](https://jrakotoharisoa.dev) *(coming soon)*
-- **Speaking** at meetups/conferences about developer experience & type safety
-- **Mentoring** engineers on system design & career growth
-
----
-
 <p align="center">
   <sub>Built with ❤️ using <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-stats</a>, <a href="https://github.com/ashutosh00710/github-readme-activity-graph">activity-graph</a>, <a href="https://skillicons.dev">skillicons</a> & <a href="https://readme-typing-svg.herokuapp.com">readme-typing-svg</a></sub>
 </p>
