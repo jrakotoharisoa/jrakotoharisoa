@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/johannrakotoharisoa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/jrakotoharisoa"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter" /></a>
+  <a href="https://www.linkedin.com/in/jrakotoharisoa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/jrakotoharisoa"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:johann.rakotoharisoa@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -15,14 +14,10 @@
 
 ```typescript
 const johann = {
-  role: "Staff/Principal Engineer",
-  focus: ["Developer Experience", "Build Systems", "Type Safety", "Infrastructure"],
-  currently: {
-    building: "Internal developer platform at scale",
-    learning: "Rust, eBPF, WebAssembly",
-    contributing: "react-router/typegen, TypeScript ecosystem"
-  },
-  philosophy: "Developer experience is a product, not an afterthought",
+  role: "Technical Leader @Comet",
+  title: "AI-Native Product Engineering • AI Agents & Web Development",
+  focus: ["AI Agents", "Agentic Coding Systems", "Web Engineering", "Product Engineering"],
+  philosophy: "Combining deep web engineering, product thinking, and AI-driven workflows to build better software, faster",
   location: "France 🇫🇷",
   timezone: "CET (UTC+1)"
 };
@@ -42,14 +37,14 @@ const johann = {
   <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,vite,vitest,playwright" alt="Frameworks" />
 </p>
 
-**Developer Tools & Infrastructure**
+**AI & Agentic Systems**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,terraform,linux,vim,vscode" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=python,github,git,vscode" alt="AI Tools" />
 </p>
 
-**Observability & Quality**
+**Web Engineering & Quality**
 <p>
-  <img src="https://skillicons.dev/icons?i=grafana,prometheus,eslint,prettier,typescript" alt="Quality" />
+  <img src="https://skillicons.dev/icons?i=typescript,eslint,prettier,jest,playwright,githubactions" alt="Quality" />
 </p>
 
 ---
