@@ -25,30 +25,6 @@ const johann = {
 
 ---
 
-### ⚡ Tech Stack
-
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,rust,go,python,bash" alt="Languages" />
-</p>
-
-**Frameworks & Runtime**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,vite,vitest,playwright" alt="Frameworks" />
-</p>
-
-**AI & Agentic Systems**
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,github,vscode" alt="AI Stack" />
-</p>
-
-**Web Engineering & Quality**
-<p>
-  <img src="https://skillicons.dev/icons?i=typescript,eslint,prettier,jest,playwright,githubactions" alt="Quality" />
-</p>
-
----
-
 ### 📊 GitHub Analytics
 
 <p align="center">
