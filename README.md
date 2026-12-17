@@ -39,7 +39,7 @@ const johann = {
 
 **AI & Agentic Systems**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,github,git,vscode" alt="AI Tools" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,github,vscode" alt="AI Stack" />
 </p>
 
 **Web Engineering & Quality**
