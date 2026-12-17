@@ -77,8 +77,8 @@ const johann = {
 
 | Project | Area | Impact |
 |---------|------|--------|
-| [`react-router/typegen`](https://github.com/remix-run/react-router) | Type-safe routing generation | Improved type inference, DX enhancements |
-| TypeScript ecosystem | Compiler/language tooling | Type safety patterns, developer experience |
+| [`react-router`](https://github.com/remix-run/react-router) | Type-safe routing (`typegen`) | Improved type inference, DX enhancements, route generation |
+| [`@types/react`](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react) | Type definitions | React 18+ types, hooks, concurrent features, library author types |
 
 ```text
 🔍 Exploring:  Rust for CLI tools  •  eBPF for observability  •  WASM for edge compute
